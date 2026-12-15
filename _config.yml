@@ -4,7 +4,7 @@ lang: fr
 # Domaine personnalisé (inspir-you.fr) : url: "https://www.inspir-you.fr", baseurl: ""
 # Site de projet GitHub Pages : url: "https://UTILISATEUR.github.io", baseurl: "/NOM-DU-DEPOT"
 url: "b3nj.github.io"
-baseurl: "/inspiryou.github.io"
+baseurl: "/inspiryou"
 permalink: pretty
 plugins:
   - jekyll-sitemap
