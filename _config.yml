@@ -1,0 +1,15 @@
+title: Inspir-You
+description: Coaching, bilan de compétences et formation à Metz et en Grand Est.
+lang: fr
+# Domaine personnalisé (inspir-you.fr) : url: "https://www.inspir-you.fr", baseurl: ""
+# Site de projet GitHub Pages : url: "https://UTILISATEUR.github.io", baseurl: "/NOM-DU-DEPOT"
+url: "b3nj.github.io"
+baseurl: "/inspiryou.github.io"
+permalink: pretty
+plugins:
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

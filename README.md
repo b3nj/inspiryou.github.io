@@ -1,8 +1,8 @@
-# Inspir-You — site statique
-HTML/CSS pur, sans build. Déployable tel quel sur GitHub Pages (`.nojekyll` inclus).
+# Inspir-You — Jekyll / GitHub Pages
+Local : `bundle install && bundle exec jekyll serve`
 
-À ajouter avant mise en ligne :
-- `img/` : fournis (logo, photos, cpf, favicon générée)
-- `docs/` : fournis
-- `fonts/tenor-sans.woff2` (optionnel, auto-hébergée pour éviter Google Fonts / RGPD)
-- `contact.html` : remplacer YOUR_FORM_ID (Formspree ou équivalent)
+- Pages : `index.html`, `services.html`, `avis-clients.html`, `contact.html`, `mentions-legales.html`
+- Avis clients : `_data/reviews.json` (une entrée = un avis) ; menu : `_data/nav.yml`
+- Layout : `_layouts/default.html` ; styles : `assets/css/style.css`
+- À faire : `contact.html` → remplacer YOUR_FORM_ID (Formspree) ; `_config.yml` → url/baseurl ; `assets/fonts/tenor-sans.woff2` (optionnel)
+- GitHub : Settings → Pages → Deploy from branch → main / (root)
